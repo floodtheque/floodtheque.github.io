@@ -1,0 +1,1 @@
+function r(i){let t=0;for(let n=0;n<i.length;n++)t=t*31+i.charCodeAt(n)|0;return`tint-${Math.abs(t)%4+1}`}function e(i){return i.split(/[\s-]+/).filter(Boolean).map(t=>t.charAt(0).toUpperCase()).slice(0,2).join("")}export{r as a,e as b};
